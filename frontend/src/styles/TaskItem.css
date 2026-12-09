@@ -38,10 +38,29 @@
   font-size: 14px;
 }
 
-.task-status {
+.task-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   margin-top: auto;
+}
+
+.task-status {
   font-size: 13px;
   color: #888;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.task-actions button {
+  padding: 4px 10px;
+  border: 1px solid #999;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
 }
 
 .task-item.completed .task-title {

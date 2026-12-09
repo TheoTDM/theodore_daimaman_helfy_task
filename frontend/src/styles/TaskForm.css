@@ -1,0 +1,70 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.task-form h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.task-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.task-form input,
+.task-form textarea,
+.task-form select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  font: inherit;
+}
+
+.task-form textarea {
+  resize: vertical;
+}
+
+.form-error {
+  margin: 0;
+  color: #c0392b;
+  font-size: 14px;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.form-buttons button {
+  padding: 8px 16px;
+  border: 1px solid #999;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.form-buttons button[type='submit'] {
+  background: #222;
+  border-color: #222;
+  color: #fff;
+}

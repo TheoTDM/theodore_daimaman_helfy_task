@@ -1,6 +1,6 @@
 import '../styles/TaskItem.css';
 
-function TaskItem({ task }) {
+function TaskItem({ task, onEdit }) {
   const createdAt = new Date(task.createdAt).toLocaleDateString();
 
   return (
@@ -13,7 +13,12 @@ function TaskItem({ task }) {
       <h3 className="task-title">{task.title}</h3>
       {task.description && <p className="task-description">{task.description}</p>}
 
-      <span className="task-status">{task.completed ? 'Completed' : 'Pending'}</span>
+      <div className="task-item-footer">
+        <span className="task-status">{task.completed ? 'Completed' : 'Pending'}</span>
+        <div className="task-actions">
+          <button onClick={() => onEdit(task)}>Edit</button>
+        </div>
+      </div>
     </div>
   );
 }

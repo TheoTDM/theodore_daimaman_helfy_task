@@ -10,7 +10,7 @@ function getCardsPerView() {
   return 3;
 }
 
-function TaskList({ tasks }) {
+function TaskList({ tasks, onEdit }) {
   // position only goes up or down, never resets to 0 when we reach the end (endless)
   const [position, setPosition] = useState(0);
   const [cardsPerView, setCardsPerView] = useState(getCardsPerView);
@@ -66,7 +66,7 @@ function TaskList({ tasks }) {
         <div className="carousel-viewport" style={{ '--cards': visibleCount }}>
           {slots.map((slot) => (
             <div key={slot} className="carousel-slide" style={{ '--offset': slot - position }}>
-              <TaskItem task={tasks[wrap(slot)]} />
+              <TaskItem task={tasks[wrap(slot)]} onEdit={onEdit} />
             </div>
           ))}
         </div>
