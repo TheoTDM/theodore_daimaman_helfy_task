@@ -35,6 +35,7 @@ body {
 .add-button {
   padding: 8px 16px;
   border: 1px solid #222;
+  border-radius: 6px;
   background: #222;
   color: #fff;
   font: inherit;
