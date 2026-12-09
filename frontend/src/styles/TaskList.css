@@ -1,0 +1,48 @@
+.carousel-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.carousel-viewport {
+  --gap: 16px;
+  position: relative;
+  flex: 1;
+  height: 220px;
+  overflow: hidden;
+}
+
+/* every slide sits at left: 0 and is moved into place by its offset from the current position */
+.carousel-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: calc((100% - (var(--cards) - 1) * var(--gap)) / var(--cards));
+  transform: translateX(calc(var(--offset) * (100% + var(--gap))));
+  transition: transform 0.5s ease;
+}
+
+.carousel-arrow {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border: 1px solid #ccc;
+  background: #fff;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.carousel-counter {
+  margin: 12px 0 0;
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+}
+
+.task-list-empty {
+  padding: 40px 0;
+  text-align: center;
+  color: #777;
+}
