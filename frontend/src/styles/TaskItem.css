@@ -30,12 +30,17 @@
 .task-title {
   margin: 0;
   font-size: 18px;
+  overflow-wrap: anywhere;
 }
 
 .task-description {
   margin: 0;
   color: #555;
   font-size: 14px;
+  overflow-wrap: anywhere;
+  /* long descriptions scroll inside the card so the buttons stay visible */
+  min-height: 0;
+  overflow-y: auto;
 }
 
 .task-item-footer {
