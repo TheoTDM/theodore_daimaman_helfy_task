@@ -1,4 +1,5 @@
 const express = require('express');
+const validateTask = require('../middleware/validateTask');
 
 const router = express.Router();
 
@@ -16,7 +17,7 @@ router.get('/', (req, res) => {
 });
 
 // POST /api/tasks - Create a new task
-router.post('/', (req, res) => {
+router.post('/', validateTask, (req, res) => {
   const { title, description, priority } = req.body;
 
   const task = {
@@ -34,7 +35,7 @@ router.post('/', (req, res) => {
 });
 
 // PUT /api/tasks/:id - Update a task
-router.put('/:id', (req, res) => {
+router.put('/:id', validateTask, (req, res) => {
   const task = findTask(req.params.id);
   
   if (!task) {
