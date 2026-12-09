@@ -1,0 +1,21 @@
+.task-filter {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.task-filter button {
+  padding: 6px 14px;
+  border: 1px solid #999;
+  background: #fff;
+  font: inherit;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.task-filter button.active {
+  background: #222;
+  border-color: #222;
+  color: #fff;
+}

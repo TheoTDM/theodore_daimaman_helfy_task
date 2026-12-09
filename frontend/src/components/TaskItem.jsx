@@ -1,6 +1,6 @@
 import '../styles/TaskItem.css';
 
-function TaskItem({ task, onEdit }) {
+function TaskItem({ task, onEdit, onToggle, onDelete }) {
   const createdAt = new Date(task.createdAt).toLocaleDateString();
 
   return (
@@ -16,7 +16,9 @@ function TaskItem({ task, onEdit }) {
       <div className="task-item-footer">
         <span className="task-status">{task.completed ? 'Completed' : 'Pending'}</span>
         <div className="task-actions">
+          <button onClick={() => onToggle(task)}>{task.completed ? 'Undo' : 'Complete'}</button>
           <button onClick={() => onEdit(task)}>Edit</button>
+          <button onClick={() => onDelete(task)}>Delete</button>
         </div>
       </div>
     </div>
